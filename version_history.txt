@@ -1,3 +1,8 @@
+0.2.0 – 2026-12-19
+* Nutzungsbedingungen: neuer Abschnitt 5 „Kostenlose Testphase und spätere Kosten“ (Anker #testphase, aus der App verlinkt): Testversion, derzeit kostenlos; App oder einzelne Funktionen können später kostenpflichtig werden, kein Anspruch auf dauerhaft kostenlose Nutzung, keine Kosten ohne ausdrückliche Bestellung. Folgende Abschnitte neu nummeriert, Stand 19. Dezember 2026.
+* Datenschutzerklärung und Impressum: „kostenlos“ heißt jetzt „derzeit kostenlos“.
+* Nutzungsbedingungen, Abschnitt „Verfügbarkeit und Änderungen“: Bestehende Funktionen können jederzeit geändert, eingeschränkt oder wieder entfernt werden; kein Anspruch darauf, dass alles so bleibt.
+
 0.1.7 – 2026-12-17
 * Datenschutzerklärung: Austausch mit der App Our Sweet Journeys auf dem Gerät (Prüfen, ob sie installiert ist; übergebene Angaben bei „Zu Reise hinzufügen“ und „Lokale in der Nähe“) ergänzt; Stand 17. Dezember 2026.
 
